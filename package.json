@@ -1,0 +1,10 @@
+{
+  "name": "phoenix-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Installs, launches, updates and rolls back Discord Phoenix with Sunbird, and ships the link-truth plugin",
+  "type": "module",
+  "bin": { "phoenix-kit": "src/cli.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22.15" }
+}
